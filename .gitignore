@@ -1,0 +1,18 @@
+# uv / virtualenv
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Packaging output
+*.dmg
+dmg_staging/
+
+.env
+
+# OS
+.DS_Store
