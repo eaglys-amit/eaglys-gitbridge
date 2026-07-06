@@ -14,6 +14,10 @@ git -C <tmp> push --mirror  <github-url>
 `--mirror` copies every ref exactly as-is, so nothing is lost. The destination
 GitHub repo is created empty first, so the push can never clobber existing data.
 
+> **Just want to use the app?** See **[USAGE.md](USAGE.md)** for the end-user
+> guide: installing the DMG, creating the GitLab/GitHub tokens, and running a
+> transfer. The rest of this README is for developers building from source.
+
 ## Requirements
 
 - Python 3.10+
@@ -49,7 +53,6 @@ Tokens are entered directly in the app's **Access Token Status** panel — no
 environment variables or `.env` file needed. Click **Save to Keychain** to
 store them securely in the OS keyring (macOS Keychain, Windows Credential
 Locker, or Secret Service on Linux); they're reloaded automatically next launch.
-Use the **Show** toggle to reveal what you've typed.
 
 ## Usage
 
